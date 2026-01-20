@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Karthikai Jothi | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root {
+  --primary: #38bdf8;
+  --secondary: #6366f1;
+  --bg: #020617;
+  --glass: rgba(255,255,255,0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: #e5e7eb;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 3.8rem;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+header h2 {
+  margin-top: 15px;
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+
+header a {
+  margin-top: 30px;
+  padding: 14px 30px;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  color: #020617;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: transform 0.3s;
+}
+
+header a:hover {
+  transform: scale(1.08);
+}
+
+/* ---------- SECTIONS ---------- */
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 80px 20px;
+}
+
+section h3 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  text-align: center;
+  color: var(--primary);
+}
+
+/* ---------- GLASS CARD ---------- */
+.card {
+  background: var(--glass);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 30px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* ---------- ABOUT ---------- */
+.about p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* ---------- SKILLS ---------- */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.skills span {
+  margin: 10px;
+  padding: 12px 22px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: #020617;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+/* ---------- PROJECTS ---------- */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.project h4 {
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+
+/* ---------- CONTACT ---------- */
+.contact p {
+  text-align: center;
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background: #020617;
+  text-align: center;
+  padding: 25px;
+  color: #94a3b8;
+}
+
+/* ---------- ANIMATION ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width: 600px) {
+  header h1 {
+    font-size: 2.8rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header>
+  <h1>Karthikai Jothi</h1>
+  <h2><span id="typing"></span></h2>
+  <a href="#projects">View My Work</a>
+</header>
+
+<!-- ABOUT -->
+<section class="reveal">
+  <h3>About Me</h3>
+  <div class="card about">
+    <p>
+      I am a passionate Frontend Developer and CodeAlpha Intern who builds
+      modern, responsive, and visually appealing web applications using
+      HTML, CSS, and JavaScript. I focus on clean UI, smooth animations,
+      and real-world usability.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="reveal">
+  <h3>Skills</h3>
+  <div class="card skills">
+    <span>HTML5</span>
+    <span>CSS3</span>
+    <span>JavaScript</span>
+    <span>Responsive Design</span>
+    <span>Git & GitHub</span>
+    <span>UI/UX Design</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="reveal" id="projects">
+  <h3>Projects</h3>
+  <div class="projects">
+    <div class="card project">
+      <h4>Advanced Calculator</h4>
+      <p>Interactive calculator with modern UI and keyboard support.</p>
+    </div>
+    <div class="card project">
+      <h4>Image Gallery</h4>
+      <p>Animated gallery with lightbox, navigation and hover effects.</p>
+    </div>
+    <div class="card project">
+      <h4>Portfolio Website</h4>
+      <p>Single-page modern portfolio with glassmorphism design.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="reveal">
+  <h3>Contact</h3>
+  <div class="card contact">
+    <p>Email: yourmail@example.com</p>
+    <p>GitHub: github.com/yourusername</p>
+    <p>LinkedIn: linkedin.com/in/yourname</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Karthikai Jothi | Frontend Developer
+</footer>
+
+<script>
+/* Typing Effect */
+const text = ["Frontend Developer", "CodeAlpha Intern", "UI Designer"];
+let i = 0, j = 0, current = "", isDeleting = false;
+const typing = document.getElementById("typing");
+
+function typeEffect() {
+  if (i < text.length) {
+    if (!isDeleting && j <= text[i].length) {
+      current = text[i].substring(0, j++);
+    } else if (isDeleting && j >= 0) {
+      current = text[i].substring(0, j--);
+    }
+    typing.textContent = current;
+
+    if (j === text[i].length) isDeleting = true;
+    if (j === 0 && isDeleting) {
+      isDeleting = false;
+      i++;
+    }
+  }
+  setTimeout(typeEffect, isDeleting ? 60 : 120);
+}
+typeEffect();
+
+/* Scroll Reveal */
+const reveals = document.querySelectorAll(".reveal");
+window.addEventListener("scroll", () => {
+  reveals.forEach(r => {
+    const top = r.getBoundingClientRect().top;
+    if (top < window.innerHeight - 100) {
+      r.classList.add("active");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
